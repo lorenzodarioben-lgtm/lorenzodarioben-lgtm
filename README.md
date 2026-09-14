@@ -7,7 +7,7 @@
   />
 </div>
 
-Computer Science student at Deakin University building tested cloud, full-stack, backend, and DevOps projects.
+Computer Science student at Deakin University (92 WAM) building tested cloud, full-stack, backend, and DevOps projects.
 
 ## Core stack
 
